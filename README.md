@@ -41,8 +41,17 @@ sh install.sh
 Then restart your host or rescan its plug-ins.
 
 - **macOS:** both plug-ins are installed for all users, so you are asked for an administrator's password. Run the script without `sudo`.
-- **macOS:** the builds are not yet signed with an Apple Developer ID or notarised, so macOS is likely to refuse to load them after a download.
 - **Linux:** the CLAP is installed in `~/.clap`.
+
+### macOS says it cannot verify ScatterShot
+
+The builds are not yet signed with an Apple Developer ID or notarised, so macOS may refuse to load a downloaded copy. If it does, and you got it from here, open Terminal after installing and run:
+
+```bash
+sudo xattr -dr com.apple.quarantine /Library/Audio/Plug-Ins/CLAP/ScatterShot.clap /Library/Audio/Plug-Ins/Components/ScatterShot.component
+```
+
+It asks for your password and removes the "downloaded from the internet" mark from the two ScatterShot plug-ins, and from nothing else. Then restart your host.
 
 ## First steps
 
