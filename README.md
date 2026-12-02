@@ -38,7 +38,7 @@ sh install.sh
 
 Then restart your host or rescan its plug-ins.
 
-- **macOS:** the CLAP is installed for you, the Audio Unit for all users, so you are asked for an administrator's password. Run the script without `sudo`.
+- **macOS:** both plug-ins are installed for all users, so you are asked for an administrator's password. Run the script without `sudo`.
 - **macOS:** the builds are not yet signed with an Apple Developer ID or notarised, so macOS is likely to refuse to load them after a download.
 - **Linux:** the CLAP is installed in `~/.clap`.
 
@@ -48,7 +48,7 @@ Open **Browser**, add a folder of samples, and load files with a double-click or
 
 ## Problems and ideas
 
-Please [open an issue](https://github.com/goodloops-mirror/ScatterShotDev/issues). You need a GitHub account. For a problem, say:
+In the plug-in, **Settings** → **About** has buttons that fill in your version, system and host. Or [open an issue](https://github.com/goodloops-mirror/ScatterShotDev/issues). You need a GitHub account. For a problem, say:
 
 - the ScatterShot version
 - your system and its version, and on Linux whether you use X11 or Wayland
