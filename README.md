@@ -6,6 +6,8 @@ ScatterShot is free to use. It is still before version 1.0, so expect rough edge
 
 **This repository holds no source code.** It is the place for downloads, problem reports and ideas.
 
+![The mixer: eight slots, each with its sample, search term, pitch, gain, equaliser, drive, distortion, pan and level](screenshot.png)
+
 ## What it does
 
 - Eight slots with one sample each, played by MIDI notes you can choose or teach it
