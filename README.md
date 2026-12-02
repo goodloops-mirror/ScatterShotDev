@@ -55,6 +55,8 @@ It asks for your password and removes the "downloaded from the internet" mark fr
 
 ## First steps
 
+When you start for the first time, a small card in a corner of the window leads you through the first steps and ticks each one off. **Skip** closes it, and **First steps** on the About page brings it back.
+
 Open **Browser**, add a folder of samples, and load files with a double-click or by dragging them onto a slot. The slots start on MIDI notes 36 to 43 (C1 to G1); change them on the **Settings** page. A right click on a slot opens its menu.
 
 ## Problems and ideas
