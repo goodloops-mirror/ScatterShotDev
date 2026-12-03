@@ -32,26 +32,13 @@ There is no Windows version and no Intel Mac version.
 
 Releases are listed on this repository's [Releases page](https://github.com/goodloops-mirror/ScatterShotDev/releases). Until 1.0, each is marked as a pre-release.
 
-Unpack the file for your system, open a terminal in the unpacked folder and run:
+**macOS:** open the `.pkg` and follow the installer. It installs the CLAP plug-in, the Audio Unit or both, as you choose, for all users, so you are asked for an administrator's password.
 
-```bash
-sh install.sh
-```
+**Linux:** unpack the archive, open a terminal in the unpacked folder and run `sh install.sh`. The CLAP is installed in `~/.clap`.
 
 Then restart your host or rescan its plug-ins.
 
-- **macOS:** both plug-ins are installed for all users, so you are asked for an administrator's password. Run the script without `sudo`.
-- **Linux:** the CLAP is installed in `~/.clap`.
-
-### macOS says it cannot verify ScatterShot
-
-The builds are not yet signed with an Apple Developer ID or notarised, so macOS may refuse to load a downloaded copy. If it does, and you got it from here, open Terminal after installing and run:
-
-```bash
-sudo xattr -dr com.apple.quarantine /Library/Audio/Plug-Ins/CLAP/ScatterShot.clap /Library/Audio/Plug-Ins/Components/ScatterShot.component
-```
-
-It asks for your password and removes the "downloaded from the internet" mark from the two ScatterShot plug-ins, and from nothing else. Then restart your host.
+To remove ScatterShot from a Mac, delete `ScatterShot.clap` in `/Library/Audio/Plug-Ins/CLAP`, `ScatterShot.component` in `/Library/Audio/Plug-Ins/Components`, and the folder `/Library/Application Support/GoodLoops`.
 
 ## First steps
 
