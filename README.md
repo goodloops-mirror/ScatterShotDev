@@ -2,22 +2,30 @@
 
 An 8-slot sample instrument by GoodLoops. Point it at your own sample folders, search, or let chance fill the slots, then shape each one.
 
-ScatterShot is free to use. It is still before version 1.0, so expect rough edges and keep copies of projects that matter.
+ScatterShot can be used free of charge; a licence removes the free version's time limit.
 
 **This repository holds no source code.** It is the place for downloads, problem reports and ideas.
 
-![The mixer: eight slots, each with its sample, search term, pitch, gain, equaliser, drive, distortion, pan and level](screenshot.png)
+![The mixer: eight slots, each with its search term, pitch, gain, equaliser, drive, distortion, envelope, pan and level](screenshot.png)
 
 ## What it does
 
 - Eight slots with one sample each, played by MIDI notes you can choose or teach it
+- Keys mode: one slot across the whole keyboard, with tuning by ear, pitch wheel and sustain pedal
 - Search across your sample folders, even large collections, with a search term per slot
 - Random loading, for one slot or all eight, with locks for the ones you want to keep
-- Per slot: gain, pitch, 4-band EQ, overdrive, distortion, pan, level and choke groups
+- Per slot: gain, pitch, envelope with one-shot or gate, 4-band EQ, overdrive, distortion, pan, level and choke groups
 - Separate outputs, copy and paste between slots, undo and redo
-- Presets that work on macOS and Linux
+- Back and forward through the samples each slot has held
+- Presets that work on macOS and Linux, one of which new instances can start with
 
 No samples are included. Presets refer to your files and never contain them.
+
+## Free version and licence
+
+**Your projects are always safe with ScatterShot.** The free version has every feature for 30 minutes after your host loads it. After that, loading and randomising samples, stepping through a slot's history, presets, copying between slots and tuning are switched off until host restart. So that you cannot lose a sample, clearing a slot is off too. Everything you have made keeps playing exactly as it sounded, and your projects open, save and bounce as before: no noise, no silence, no interruptions. A licence removes the limit. New features work the same way: all of them for the first 30 minutes, and some only with a licence after that. Projects that use them keep playing correctly with or without a licence.
+
+Licences are sold at [good-loops.com/scattershot](https://www.good-loops.com/scattershot). To enter one, open **Settings** → **About** → **Licence**, then type your name and key, or paste the text of your `.license` file and press **Activate**. It is checked on your computer, without going online, and works on all computers you use.
 
 ## Requirements
 
@@ -30,7 +38,7 @@ There is no Windows version and no Intel Mac version.
 
 ## Download and install
 
-Releases are listed on this repository's [Releases page](https://github.com/goodloops-mirror/ScatterShotDev/releases). Until 1.0, each is marked as a pre-release.
+Releases are listed on this repository's [Releases page](https://github.com/goodloops-mirror/ScatterShotDev/releases).
 
 **macOS:** open the `.pkg` and follow the installer. It installs the CLAP plug-in, the Audio Unit or both, as you choose, for all users, so you are asked for an administrator's password.
 
@@ -61,9 +69,10 @@ In the plug-in, **Settings** → **About** has buttons that fill in your version
 
 Copyright (C) 2026 Hans Hafner. All rights reserved.
 
-- You may use ScatterShot free of charge, also for commercial music.
-- You may pass on the free releases, unchanged and with all their files.
-- You may not sell ScatterShot, nor change or reverse engineer it, except where the law allows it.
+- You may use ScatterShot free of charge, with the free version's limit, also for commercial music.
+- A licence is for one person, on all computers they use. Its key may not be passed on.
+- You may pass on the releases, unchanged and with all their files.
+- You may not sell ScatterShot, change or reverse engineer it, or get around its limit, except where the law allows it.
 - It comes without any warranty, as far as the law permits.
 
-A later paid version may have other terms. ScatterShot contains work by others under their own licences: see `THIRD-PARTY-NOTICES.txt` in each download.
+The full terms are in `LICENSE` in each download. ScatterShot contains work by others under their own licences: see `THIRD-PARTY-NOTICES.txt`.
