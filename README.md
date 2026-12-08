@@ -14,10 +14,12 @@ ScatterShot can be used free of charge; a licence removes the free version's tim
 - Keys mode: one slot across the whole keyboard, with tuning by ear, pitch wheel and sustain pedal
 - Search across your sample folders, even large collections, with a search term per slot
 - Random loading, for one slot or all eight, with locks for the ones you want to keep
-- Per slot: gain, pitch, envelope with one-shot or gate, 4-band EQ, overdrive, distortion, pan, level and choke groups
+- Per slot: gain, pitch with fine tuning, envelope with one-shot or gate, 4-band EQ, overdrive, distortion, pan, level and choke groups
 - Separate outputs, copy and paste between slots, undo and redo
 - Back and forward through the samples each slot has held
-- Presets that work on macOS and Linux, one of which new instances can start with
+- Presets that work on macOS and Linux, sorted into folders as you like, one of which new instances can start with
+- Eight built-in presets that fill in the search terms, to get going quickly
+- MIDI learn: control the knobs, switches and buttons from your own controller
 
 No samples are included. Presets refer to your files and never contain them.
 
@@ -53,6 +55,10 @@ To remove ScatterShot from a Mac, delete `ScatterShot.clap` in `/Library/Audio/P
 When you start for the first time, a small card in a corner of the window leads you through the first steps and ticks each one off. **Skip** closes it, and **First steps** on the About page brings it back.
 
 Open **Browser**, add a folder of samples, and load files with a double-click or by dragging them onto a slot. The slots start on MIDI notes 36 to 43 (C1 to G1); change them on the **Settings** page. A right click on a slot opens its menu.
+
+With your samples added, pick a built-in preset such as **GM Set** from the preset menu at the top and press **Random into all slots**.
+
+To use a controller, press **MIDI Learn**, click a control and move a knob on your controller. **Settings** → **MIDI list** shows what is assigned.
 
 ## Problems and ideas
 
