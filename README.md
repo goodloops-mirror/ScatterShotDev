@@ -17,6 +17,7 @@ ScatterShot can be used free of charge; a licence removes the free version's tim
 - Per slot: gain, pitch with fine tuning, envelope with one-shot or gate, 4-band EQ, overdrive, distortion, pan, level and choke groups
 - Separate outputs, copy and paste between slots, undo and redo
 - Back and forward through the samples each slot has held
+- Reverse: play a slot's sample backwards, between the start and end you set
 - Presets that work on macOS and Linux, sorted into folders as you like, one of which new instances can start with
 - Eight built-in presets that fill in the search terms, to get going quickly
 - MIDI learn: control the knobs, switches and buttons from your own controller
@@ -25,7 +26,7 @@ No samples are included. Presets refer to your files and never contain them.
 
 ## Free version and licence
 
-**Your projects are always safe with ScatterShot.** The free version has every feature for 30 minutes after your host loads it. After that, loading and randomising samples, stepping through a slot's history, presets, copying between slots and tuning are switched off until host restart. So that you cannot lose a sample, clearing a slot is off too. Everything you have made keeps playing exactly as it sounded, and your projects open, save and bounce as before: no noise, no silence, no interruptions. A licence removes the limit. New features work the same way: all of them for the first 30 minutes, and some only with a licence after that. Projects that use them keep playing correctly with or without a licence.
+**Your projects are always safe with ScatterShot.** The free version has every feature for 30 minutes after your host loads it. After that, loading and randomising samples, stepping through a slot's history, presets, copying between slots, tuning and reversing are switched off until host restart. So that you cannot lose a sample, clearing a slot is off too. Everything you have made keeps playing exactly as it sounded, and your projects open, save and bounce as before: no noise, no silence, no interruptions. A licence removes the limit. New features work the same way: all of them for the first 30 minutes, and some only with a licence after that. Projects that use them keep playing correctly with or without a licence.
 
 Licences are sold at [good-loops.com/scattershot](https://www.good-loops.com/scattershot). To enter one, open **Settings** → **About** → **Licence**, then type your name and key, or paste the text of your `.license` file and press **Activate**. It is checked on your computer, without going online, and works on all computers you use.
 
@@ -33,22 +34,22 @@ Licences are sold at [good-loops.com/scattershot](https://www.good-loops.com/sca
 
 | System | Formats |
 |---|---|
-| macOS 13 or newer, Apple Silicon | CLAP, Audio Unit |
-| Linux x86_64 with glibc 2.39 or newer, such as Debian 13 or Linux Mint 22 | CLAP |
+| macOS 13 or newer, Apple Silicon or Intel | CLAP, VST3, Audio Unit |
+| Linux x86_64 with glibc 2.39 or newer, such as Debian 13 or Linux Mint 22 | CLAP, VST3 |
 
-There is no Windows version and no Intel Mac version.
+There is no Windows version.
 
 ## Download and install
 
 Releases are listed on this repository's [Releases page](https://github.com/goodloops-mirror/ScatterShotDev/releases).
 
-**macOS:** open the `.pkg` and follow the installer. It installs the CLAP plug-in, the Audio Unit or both, as you choose, for all users, so you are asked for an administrator's password.
+**macOS:** open the `.pkg` and follow the installer. It installs the CLAP plug-in, the VST3 and the Audio Unit, as you choose, for all users, so you are asked for an administrator's password.
 
-**Linux:** unpack the archive, open a terminal in the unpacked folder and run `sh install.sh`. The CLAP is installed in `~/.clap`.
+**Linux:** unpack the archive, open a terminal in the unpacked folder and run `sh install.sh`. The CLAP is installed in `~/.clap` and the VST3 in `~/.vst3`.
 
 Then restart your host or rescan its plug-ins.
 
-To remove ScatterShot from a Mac, delete `ScatterShot.clap` in `/Library/Audio/Plug-Ins/CLAP`, `ScatterShot.component` in `/Library/Audio/Plug-Ins/Components`, and the folder `/Library/Application Support/GoodLoops`.
+To remove ScatterShot from a Mac, delete `ScatterShot.clap` in `/Library/Audio/Plug-Ins/CLAP`, `ScatterShot.vst3` in `/Library/Audio/Plug-Ins/VST3`, `ScatterShot.component` in `/Library/Audio/Plug-Ins/Components`, and the folder `/Library/Application Support/GoodLoops`.
 
 ## First steps
 
@@ -66,7 +67,7 @@ In the plug-in, **Settings** → **About** has buttons that fill in your version
 
 - the ScatterShot version
 - your system and its version, and on Linux whether you use X11 or Wayland
-- your host and its version, and whether you use the CLAP or the Audio Unit
+- your host and its version, and whether you use the CLAP, the VST3 or the Audio Unit
 - what you did, what you expected and what happened
 
 **Issues are public.** Crash reports and screenshots can show your user name, folder names and sample names: look through them and remove what you do not want to share.
