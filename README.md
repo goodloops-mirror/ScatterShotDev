@@ -18,6 +18,8 @@ ScatterShot can be used free of charge; a licence removes the free version's tim
 - Separate outputs, copy and paste between slots, undo and redo
 - Back and forward through the samples each slot has held
 - Reverse: play a slot's sample backwards, between the start and end you set
+- Passing a project on: collect the samples of a Logic, Bitwig, Reaper or BlazarCore project into one folder, and find them again on another computer
+- A manual, installed with the plug-in and opened from its Settings page
 - Presets that work on macOS and Linux, sorted into folders as you like, one of which new instances can start with
 - Eight built-in presets that fill in the search terms, to get going quickly
 - MIDI learn: control the knobs, switches and buttons from your own controller
@@ -26,7 +28,7 @@ No samples are included. Presets refer to your files and never contain them.
 
 ## Free version and licence
 
-**Your projects are always safe with ScatterShot.** The free version has every feature for 30 minutes after your host loads it. After that, loading and randomising samples, stepping through a slot's history, presets, copying between slots, tuning and reversing are switched off until host restart. So that you cannot lose a sample, clearing a slot is off too. Everything you have made keeps playing exactly as it sounded, and your projects open, save and bounce as before: no noise, no silence, no interruptions. A licence removes the limit. New features work the same way: all of them for the first 30 minutes, and some only with a licence after that. Projects that use them keep playing correctly with or without a licence.
+**Your projects are always safe with ScatterShot.** The free version has every feature for 30 minutes after your host loads it. After that, loading and randomising samples, stepping through a slot's history, presets, copying between slots, tuning, reversing and collecting samples are switched off until host restart. So that you cannot lose a sample, clearing a slot is off too. Everything you have made keeps playing exactly as it sounded, and your projects open, save and bounce as before: no noise, no silence, no interruptions. A licence removes the limit. New features work the same way: all of them for the first 30 minutes, and some only with a licence after that. Projects that use them keep playing correctly with or without a licence.
 
 Licences are sold at [good-loops.com/scattershot](https://www.good-loops.com/scattershot). To enter one, open **Settings** → **About** → **Licence**, then type your name and key, or paste the text of your `.license` file and press **Activate**. It is checked on your computer, without going online, and works on all computers you use.
 
